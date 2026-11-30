@@ -10,6 +10,8 @@
 뉴스레터·웹 리플렛 HTML 변환 업무는 **온라인 CC4(소통) 방**으로 넘어갔다.
 기존 "HTML GitHub 관리방"은 지우지 않고 보관한다.
 
+- **저장소 고정 (2026-11-30, 대표님 지시)**: 웹뉴스레터·땡큐레터(감사 서한) HTML은 **이 저장소(UNIN9275/Web-Newsletter)에서만** 작업한다. 다른 저장소(luckydraw, Registration.unin 등)나 새 저장소에 올리지 않는다.
+
 - 인수인계서: Google Drive `사내 조직도 > 온라인 사업부 > 인수인계 > v1. 261128_HTML방_인수인계서.md`
   (https://drive.google.com/file/d/1Q5pwwpENfa44mod-R-cDbTlCglxcR-T-/view)
 - 외주 샘플(대한주산의학회 뉴스레터 4-2)도 같은 `인수인계` 폴더에 있다.
